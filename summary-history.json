@@ -1,9 +1,5 @@
 [
   {
-    "date": "18 Dec 2026",
-    "summary": "Combined summary unavailable today \u2014 API error."
-  },
-  {
     "date": "19 Dec 2026",
     "summary": "Combined summary unavailable today \u2014 API error."
   },
@@ -25,6 +21,10 @@
   },
   {
     "date": "24 Dec 2026",
+    "summary": "Combined summary unavailable today \u2014 API error."
+  },
+  {
+    "date": "25 Dec 2026",
     "summary": "Combined summary unavailable today \u2014 API error."
   }
 ]
